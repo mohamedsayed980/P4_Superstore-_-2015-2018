@@ -1784,7 +1784,7 @@ with tabs[11]:
             ax1.set_xticklabels(monthly["order_month"][::step], rotation=45, fontsize=7)
             ax1.set_ylabel("Sales ($)", color="#1565c0", fontsize=9)
             ax2.set_ylabel("Profit ($)", color="#2e7d32", fontsize=9)
-            ax1.set_title("Monthly Sales & Profit Trend (2015–2018)",
+            ax1.set_title("Monthly Sales & Profit Trend (2014–2017)",
                           fontsize=12, fontweight="bold")
             ax1.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v,_: f"${v/1000:.0f}k"))
             ax2.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v,_: f"${v/1000:.0f}k"))
